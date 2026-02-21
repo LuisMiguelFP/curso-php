@@ -1,0 +1,16 @@
+{
+    "name": "franksua/proyecto-php",
+    "description": "se vienen cositas",
+    "type": "proyect",
+    "autoload": {
+        "psr-4": {
+            "Franksua\\ProyectoPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "FRANKSUA"
+        }
+    ],
+    "require": {}
+}
